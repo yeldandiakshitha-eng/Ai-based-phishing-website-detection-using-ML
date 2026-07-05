@@ -1,0 +1,23 @@
+[
+  "url_length",
+  "domain_length",
+  "path_length",
+  "num_dots",
+  "num_hyphens",
+  "num_underscores",
+  "num_slashes",
+  "num_digits",
+  "num_special_chars",
+  "num_subdomains",
+  "num_query_params",
+  "has_https",
+  "has_ip_address",
+  "has_at_symbol",
+  "has_double_slash_redirect",
+  "has_prefix_suffix",
+  "is_shortened_url",
+  "suspicious_word_count",
+  "digit_ratio",
+  "url_entropy",
+  "https_token_in_domain"
+]

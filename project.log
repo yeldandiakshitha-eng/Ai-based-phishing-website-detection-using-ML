@@ -1,0 +1,21 @@
+2026-07-05 09:11:21 | INFO     | __main__ | Starting training pipeline
+2026-07-05 09:11:21 | INFO     | __main__ | Train shape: (4000, 21) | Test shape: (1000, 21)
+2026-07-05 09:11:21 | INFO     | __main__ | Training Decision Tree ...
+2026-07-05 09:11:22 | INFO     | __main__ | Decision Tree -> Acc: 0.9650 | F1: 0.9650 | ROC-AUC: 0.9765 (0.6s)
+2026-07-05 09:11:22 | INFO     | __main__ | Training Random Forest ...
+2026-07-05 09:11:33 | INFO     | __main__ | Random Forest -> Acc: 0.9860 | F1: 0.9860 | ROC-AUC: 0.9914 (10.9s)
+2026-07-05 09:11:33 | INFO     | __main__ | Training Logistic Regression ...
+2026-07-05 09:11:33 | INFO     | __main__ | Logistic Regression -> Acc: 0.9140 | F1: 0.9138 | ROC-AUC: 0.9723 (0.2s)
+2026-07-05 09:11:33 | INFO     | __main__ | Training Support Vector Machine ...
+2026-07-05 09:11:47 | INFO     | __main__ | Support Vector Machine -> Acc: 0.9800 | F1: 0.9800 | ROC-AUC: 0.9864 (14.0s)
+2026-07-05 09:11:47 | INFO     | __main__ | Training Naive Bayes ...
+2026-07-05 09:11:47 | INFO     | __main__ | Naive Bayes -> Acc: 0.8820 | F1: 0.8806 | ROC-AUC: 0.9491 (0.1s)
+2026-07-05 09:11:47 | INFO     | __main__ | Training K-Nearest Neighbors ...
+2026-07-05 09:11:47 | INFO     | __main__ | K-Nearest Neighbors -> Acc: 0.9750 | F1: 0.9751 | ROC-AUC: 0.9877 (0.6s)
+2026-07-05 09:11:47 | INFO     | __main__ | Model comparison table saved to /home/claude/AI_Phishing_Detection/models/model_comparison.csv
+2026-07-05 09:11:48 | INFO     | __main__ | Best model: Random Forest -> saved to /home/claude/AI_Phishing_Detection/models/best_model.pkl
+2026-07-05 09:11:49 | INFO     | __main__ | Saved /home/claude/AI_Phishing_Detection/models/plots/confusion_matrix.png
+2026-07-05 09:11:50 | INFO     | __main__ | Saved /home/claude/AI_Phishing_Detection/models/plots/roc_curve.png
+2026-07-05 09:11:50 | INFO     | __main__ | Saved /home/claude/AI_Phishing_Detection/models/plots/precision_recall_curve.png
+2026-07-05 09:11:50 | INFO     | __main__ | Saved /home/claude/AI_Phishing_Detection/models/plots/feature_importance.png
+2026-07-05 09:11:51 | INFO     | __main__ | Predicted 'Legitimate' for https://google.com (confidence=83.95)

@@ -1,0 +1,13 @@
+{
+  "model_name": "Random Forest",
+  "metrics": {
+    "Model": "Random Forest",
+    "Accuracy": 0.986,
+    "Precision": 0.9860279441117764,
+    "Recall": 0.9860279441117764,
+    "F1 Score": 0.9860279441117764,
+    "ROC-AUC": 0.9914279657118631,
+    "Train Time (s)": 10.88
+  },
+  "best_params": "{\"max_depth\": 10, \"n_estimators\": 200}"
+}
